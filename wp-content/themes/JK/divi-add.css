@@ -1,0 +1,56 @@
+/*--vertical-middle--elements--*/
+
+.ds-vertical-align, .middle-align { 
+    display: flex; 
+    flex-direction: column; 
+    justify-content: center;
+}
+
+
+/*--for mobile order column--*/
+@media all and (max-width: 980px) {
+/*** wrap row in a flex box ***/
+.custom_row, .main-row {
+  display: -webkit-box;
+  display: -moz-box;
+  display: -ms-flexbox;
+  display: -webkit-flex;
+  display: flex;
+-webkit-flex-wrap: wrap; /* Safari 6.1+ */
+flex-wrap: wrap;
+}
+ 
+/*** custom classes that will designate the order of columns in the flex box row ***/
+.first-on-mobile, .row-1 {
+-webkit-order: 1;
+order: 1;
+}
+ 
+.second-on-mobile, .row-2 {
+-webkit-order: 2;
+order: 2;
+}
+ 
+.third-on-mobile, .row-3 {
+-webkit-order: 3;
+order: 3;
+}
+ 
+.fourth-on-mobile, .row-4 {
+-webkit-order: 4;
+order: 4;
+}
+/*** add margin to last column ***/
+.custom_row:last-child .et_pb_column:last-child {
+margin-bottom: 30px;
+}
+ 
+}
+
+@media all and (min-width: 600px) {
+    .col-cont-2 ul{
+          column-count: 2;
+    }
+}
+
+
